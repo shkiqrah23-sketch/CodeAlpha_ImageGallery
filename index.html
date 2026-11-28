@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moments | Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Moments<span>.</span></div>
+        <p>Explore the beauty of the world through images.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="gallery-section">
+            <div class="gallery-heading">
+                <h1>Our Gallery</h1>
+                <p>A collection of beautiful moments</p>
+            </div>
+
+            <!-- Filter buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="city">City</button>
+                <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+                <button class="filter-btn" data-filter="animals">Animal Portraits</button>
+            </div>
+
+            <!-- Image gallery -->
+            <div class="gallery">
+
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Beautiful mountain landscape">
+                    <div class="image-info">
+                        <h3>Mountain Escape</h3>
+                        <p>Nature</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="city">
+                    <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=85" alt="City skyline">
+                    <div class="image-info">
+                        <h3>City Lights</h3>
+                        <p>City</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="wildlife">
+                    <img src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=85" alt="Wildlife in nature">
+                    <div class="image-info">
+                        <h3>Wildlife Wonders</h3>
+                        <p>Wildlife</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="animals">
+                    <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=900&q=85" alt="Animal portrait">
+                    <div class="image-info">
+                        <h3>Animal Portrait</h3>
+                        <p>Animals</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=85" alt="Forest trees">
+                    <div class="image-info">
+                        <h3>Forest Dreams</h3>
+                        <p>Nature</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="city">
+                    <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85" alt="Beautiful city architecture">
+                    <div class="image-info">
+                        <h3>Urban Beauty</h3>
+                        <p>City</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="wildlife">
+                    <img src="https://images.unsplash.com/photo-1549366021-9f9d2a9b8f5f?auto=format&fit=crop&w=900&q=85" alt="Wild animal in its natural habitat">
+                    <div class="image-info">
+                        <h3>Into the Wild</h3>
+                        <p>Wildlife</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="animals">
+                    <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=900&q=85" alt="Cute animal close-up portrait">
+                    <div class="image-info">
+                        <h3>Nature's Friend</h3>
+                        <p>Animal Portraits</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="close-btn" id="close" aria-label="Close">&times;</button>
+        <button class="nav-btn prev-btn" id="prev" aria-label="Previous image">&#10094;</button>
+
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Expanded gallery image">
+            <h3 id="lightbox-title"></h3>
+        </div>
+
+        <button class="nav-btn next-btn" id="next" aria-label="Next image">&#10095;</button>
+    </div>
+
+    <footer>
+        <p>© 2026 Moments Gallery | CodeAlpha Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
